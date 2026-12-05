@@ -1,0 +1,237 @@
+<?xml version='1.0' encoding='utf-8'?>
+<project source="2.7.1" version="1.0">
+  <lib desc="#Wiring" name="0" />
+  <lib desc="#Gates" name="1" />
+  <lib desc="#Plexers" name="2" />
+  <lib desc="#Arithmetic" name="3" />
+  <lib desc="#Memory" name="4" />
+  <lib desc="#I/O" name="5" />
+  <lib desc="#Base" name="6" />
+  <main name="Bai2_LogicGates" />
+  <options>
+    <a name="gateUndefined" val="ignore" />
+    <a name="simlimit" val="1000" />
+    <a name="simrand" val="0" />
+  </options>
+  <circuit name="Bai2_LogicGates">
+    <a name="circuit" val="Bai2_LogicGates" />
+    <wire from="(60,60)" to="(100,60)" />
+    <wire from="(100,60)" to="(100,70)" />
+    <wire from="(100,70)" to="(130,70)" />
+    <wire from="(60,100)" to="(100,100)" />
+    <wire from="(100,100)" to="(100,90)" />
+    <wire from="(100,90)" to="(130,90)" />
+    <wire from="(160,80)" to="(220,80)" />
+    <wire from="(60,140)" to="(100,140)" />
+    <wire from="(100,140)" to="(100,150)" />
+    <wire from="(100,150)" to="(130,150)" />
+    <wire from="(60,180)" to="(100,180)" />
+    <wire from="(100,180)" to="(100,170)" />
+    <wire from="(100,170)" to="(130,170)" />
+    <wire from="(160,160)" to="(220,160)" />
+    <wire from="(60,220)" to="(130,220)" />
+    <wire from="(160,220)" to="(220,220)" />
+    <wire from="(60,280)" to="(100,280)" />
+    <wire from="(100,280)" to="(100,290)" />
+    <wire from="(100,290)" to="(130,290)" />
+    <wire from="(60,320)" to="(100,320)" />
+    <wire from="(100,320)" to="(100,310)" />
+    <wire from="(100,310)" to="(130,310)" />
+    <wire from="(170,300)" to="(220,300)" />
+    <wire from="(60,360)" to="(100,360)" />
+    <wire from="(100,360)" to="(100,370)" />
+    <wire from="(100,370)" to="(130,370)" />
+    <wire from="(60,400)" to="(100,400)" />
+    <wire from="(100,400)" to="(100,390)" />
+    <wire from="(100,390)" to="(130,390)" />
+    <wire from="(180,380)" to="(220,380)" />
+    <wire from="(60,440)" to="(100,440)" />
+    <wire from="(100,440)" to="(100,450)" />
+    <wire from="(100,450)" to="(130,450)" />
+    <wire from="(60,480)" to="(100,480)" />
+    <wire from="(100,480)" to="(100,470)" />
+    <wire from="(100,470)" to="(130,470)" />
+    <wire from="(170,460)" to="(220,460)" />
+    <wire from="(60,520)" to="(100,520)" />
+    <wire from="(100,520)" to="(100,530)" />
+    <wire from="(100,530)" to="(130,530)" />
+    <wire from="(60,560)" to="(100,560)" />
+    <wire from="(100,560)" to="(100,550)" />
+    <wire from="(100,550)" to="(130,550)" />
+    <wire from="(170,540)" to="(220,540)" />
+    <comp lib="0" name="Pin" loc="(60,60)">
+      <a name="facing" val="east" />
+      <a name="width" val="1" />
+      <a name="label" val="A" />
+      <a name="tristate" val="false" />
+      <a name="labelloc" val="west" />
+    </comp>
+    <comp lib="0" name="Pin" loc="(60,100)">
+      <a name="facing" val="east" />
+      <a name="width" val="1" />
+      <a name="label" val="B" />
+      <a name="tristate" val="false" />
+      <a name="labelloc" val="west" />
+    </comp>
+    <comp lib="1" name="AND Gate" loc="(160,80)">
+      <a name="facing" val="east" />
+      <a name="size" val="30" />
+      <a name="inputs" val="2" />
+    </comp>
+    <comp lib="0" name="Pin" loc="(220,80)">
+      <a name="facing" val="west" />
+      <a name="width" val="1" />
+      <a name="label" val="AND_AB" />
+      <a name="output" val="true" />
+      <a name="labelloc" val="east" />
+    </comp>
+    <comp lib="0" name="Pin" loc="(60,140)">
+      <a name="facing" val="east" />
+      <a name="width" val="1" />
+      <a name="label" val="A" />
+      <a name="tristate" val="false" />
+      <a name="labelloc" val="west" />
+    </comp>
+    <comp lib="0" name="Pin" loc="(60,180)">
+      <a name="facing" val="east" />
+      <a name="width" val="1" />
+      <a name="label" val="B" />
+      <a name="tristate" val="false" />
+      <a name="labelloc" val="west" />
+    </comp>
+    <comp lib="1" name="OR Gate" loc="(160,160)">
+      <a name="facing" val="east" />
+      <a name="size" val="30" />
+      <a name="inputs" val="2" />
+    </comp>
+    <comp lib="0" name="Pin" loc="(220,160)">
+      <a name="facing" val="west" />
+      <a name="width" val="1" />
+      <a name="label" val="OR_A+B" />
+      <a name="output" val="true" />
+      <a name="labelloc" val="east" />
+    </comp>
+    <comp lib="0" name="Pin" loc="(60,220)">
+      <a name="facing" val="east" />
+      <a name="width" val="1" />
+      <a name="label" val="A" />
+      <a name="tristate" val="false" />
+      <a name="labelloc" val="west" />
+    </comp>
+    <comp lib="1" name="NOT Gate" loc="(160,220)">
+      <a name="facing" val="east" />
+      <a name="size" val="30" />
+    </comp>
+    <comp lib="0" name="Pin" loc="(220,220)">
+      <a name="facing" val="west" />
+      <a name="width" val="1" />
+      <a name="label" val="NOT_A" />
+      <a name="output" val="true" />
+      <a name="labelloc" val="east" />
+    </comp>
+    <comp lib="0" name="Pin" loc="(60,280)">
+      <a name="facing" val="east" />
+      <a name="width" val="1" />
+      <a name="label" val="A" />
+      <a name="tristate" val="false" />
+      <a name="labelloc" val="west" />
+    </comp>
+    <comp lib="0" name="Pin" loc="(60,320)">
+      <a name="facing" val="east" />
+      <a name="width" val="1" />
+      <a name="label" val="B" />
+      <a name="tristate" val="false" />
+      <a name="labelloc" val="west" />
+    </comp>
+    <comp lib="1" name="XOR Gate" loc="(170,300)">
+      <a name="facing" val="east" />
+      <a name="size" val="30" />
+      <a name="inputs" val="2" />
+    </comp>
+    <comp lib="0" name="Pin" loc="(220,300)">
+      <a name="facing" val="west" />
+      <a name="width" val="1" />
+      <a name="label" val="XOR" />
+      <a name="output" val="true" />
+      <a name="labelloc" val="east" />
+    </comp>
+    <comp lib="0" name="Pin" loc="(60,360)">
+      <a name="facing" val="east" />
+      <a name="width" val="1" />
+      <a name="label" val="A" />
+      <a name="tristate" val="false" />
+      <a name="labelloc" val="west" />
+    </comp>
+    <comp lib="0" name="Pin" loc="(60,400)">
+      <a name="facing" val="east" />
+      <a name="width" val="1" />
+      <a name="label" val="B" />
+      <a name="tristate" val="false" />
+      <a name="labelloc" val="west" />
+    </comp>
+    <comp lib="1" name="XNOR Gate" loc="(180,380)">
+      <a name="facing" val="east" />
+      <a name="size" val="30" />
+      <a name="inputs" val="2" />
+    </comp>
+    <comp lib="0" name="Pin" loc="(220,380)">
+      <a name="facing" val="west" />
+      <a name="width" val="1" />
+      <a name="label" val="XNOR" />
+      <a name="output" val="true" />
+      <a name="labelloc" val="east" />
+    </comp>
+    <comp lib="0" name="Pin" loc="(60,440)">
+      <a name="facing" val="east" />
+      <a name="width" val="1" />
+      <a name="label" val="A" />
+      <a name="tristate" val="false" />
+      <a name="labelloc" val="west" />
+    </comp>
+    <comp lib="0" name="Pin" loc="(60,480)">
+      <a name="facing" val="east" />
+      <a name="width" val="1" />
+      <a name="label" val="B" />
+      <a name="tristate" val="false" />
+      <a name="labelloc" val="west" />
+    </comp>
+    <comp lib="1" name="NAND Gate" loc="(170,460)">
+      <a name="facing" val="east" />
+      <a name="size" val="30" />
+      <a name="inputs" val="2" />
+    </comp>
+    <comp lib="0" name="Pin" loc="(220,460)">
+      <a name="facing" val="west" />
+      <a name="width" val="1" />
+      <a name="label" val="NAND" />
+      <a name="output" val="true" />
+      <a name="labelloc" val="east" />
+    </comp>
+    <comp lib="0" name="Pin" loc="(60,520)">
+      <a name="facing" val="east" />
+      <a name="width" val="1" />
+      <a name="label" val="A" />
+      <a name="tristate" val="false" />
+      <a name="labelloc" val="west" />
+    </comp>
+    <comp lib="0" name="Pin" loc="(60,560)">
+      <a name="facing" val="east" />
+      <a name="width" val="1" />
+      <a name="label" val="B" />
+      <a name="tristate" val="false" />
+      <a name="labelloc" val="west" />
+    </comp>
+    <comp lib="1" name="NOR Gate" loc="(170,540)">
+      <a name="facing" val="east" />
+      <a name="size" val="30" />
+      <a name="inputs" val="2" />
+    </comp>
+    <comp lib="0" name="Pin" loc="(220,540)">
+      <a name="facing" val="west" />
+      <a name="width" val="1" />
+      <a name="label" val="NOR" />
+      <a name="output" val="true" />
+      <a name="labelloc" val="east" />
+    </comp>
+  </circuit>
+</project>

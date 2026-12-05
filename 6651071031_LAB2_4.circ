@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<project source="2.7.1" version="1.0">
+  <lib desc="#Wiring" name="0" />
+  <lib desc="#Gates" name="1" />
+  <lib desc="#Plexers" name="2" />
+  <lib desc="#Arithmetic" name="3" />
+  <lib desc="#Memory" name="4" />
+  <lib desc="#I/O" name="5" />
+  <lib desc="#Base" name="6" />
+  <main name="Bai4_CombCircuit" />
+  <options>
+    <a name="gateUndefined" val="ignore" />
+    <a name="simlimit" val="1000" />
+    <a name="simrand" val="0" />
+  </options>
+  <circuit name="Bai4_CombCircuit">
+    <a name="circuit" val="Bai4_CombCircuit" />
+    <wire from="(60,80)" to="(130,80)" />
+    <wire from="(60,120)" to="(100,120)" />
+    <wire from="(100,120)" to="(100,100)" />
+    <wire from="(100,100)" to="(130,100)" />
+    <wire from="(100,120)" to="(100,160)" />
+    <wire from="(100,160)" to="(130,160)" />
+    <wire from="(60,180)" to="(130,180)" />
+    <wire from="(160,90)" to="(210,90)" />
+    <wire from="(210,90)" to="(210,120)" />
+    <wire from="(210,120)" to="(230,120)" />
+    <wire from="(170,170)" to="(210,170)" />
+    <wire from="(210,170)" to="(210,140)" />
+    <wire from="(210,140)" to="(230,140)" />
+    <wire from="(260,130)" to="(320,130)" />
+    <comp lib="0" name="Pin" loc="(60,80)">
+      <a name="facing" val="east" />
+      <a name="width" val="1" />
+      <a name="label" val="A" />
+      <a name="tristate" val="false" />
+      <a name="labelloc" val="west" />
+    </comp>
+    <comp lib="0" name="Pin" loc="(60,120)">
+      <a name="facing" val="east" />
+      <a name="width" val="1" />
+      <a name="label" val="B" />
+      <a name="tristate" val="false" />
+      <a name="labelloc" val="west" />
+    </comp>
+    <comp lib="0" name="Pin" loc="(60,180)">
+      <a name="facing" val="east" />
+      <a name="width" val="1" />
+      <a name="label" val="C" />
+      <a name="tristate" val="false" />
+      <a name="labelloc" val="west" />
+    </comp>
+    <comp lib="1" name="AND Gate" loc="(160,90)">
+      <a name="facing" val="east" />
+      <a name="size" val="30" />
+      <a name="inputs" val="2" />
+    </comp>
+    <comp lib="1" name="XOR Gate" loc="(170,170)">
+      <a name="facing" val="east" />
+      <a name="size" val="30" />
+      <a name="inputs" val="2" />
+    </comp>
+    <comp lib="1" name="OR Gate" loc="(260,130)">
+      <a name="facing" val="east" />
+      <a name="size" val="30" />
+      <a name="inputs" val="2" />
+    </comp>
+    <comp lib="0" name="Pin" loc="(320,130)">
+      <a name="facing" val="west" />
+      <a name="width" val="1" />
+      <a name="label" val="F" />
+      <a name="output" val="true" />
+      <a name="labelloc" val="east" />
+    </comp>
+  </circuit>
+</project>
